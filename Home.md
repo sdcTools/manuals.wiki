@@ -1,8 +1,6 @@
-Welcome to the manuals wiki!
-
 This wiki will contain the manuals in wiki format of:
 
-tau-argus 4.1
+tau-argus
 
 sdcTable
 
