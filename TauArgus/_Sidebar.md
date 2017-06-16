@@ -1,6 +1,0 @@
--   [1 Introduction](Introduction/TauManualV4.1p006.md)
--   [2 Producing Safe tables](TauManualV4.1.htms.html#10)
--   [3 A tour of τ-ARGUS](TauManualV4.1.htms.html#35)
--   [4 Reference Section - Description of the Menu Items](TauManualV4.1.htms.html#54)
--   [5 Further descriptions](TauManualV4.1.htms.html#111)
--   [6 Index](TauManualV4.1.htms.html#128)
