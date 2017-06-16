@@ -1,0 +1,177 @@
+<!DOCTYPE html><html>
+<head>
+<title></title>
+<style type="text/css">
+<!--
+.xflip {
+    -moz-transform: scaleX(-1);
+    -webkit-transform: scaleX(-1);
+    -o-transform: scaleX(-1);
+    transform: scaleX(-1);
+    filter: fliph;
+}
+.yflip {
+    -moz-transform: scaleY(-1);
+    -webkit-transform: scaleY(-1);
+    -o-transform: scaleY(-1);
+    transform: scaleY(-1);
+    filter: flipv;
+}
+.xyflip {
+    -moz-transform: scaleX(-1) scaleY(-1);
+    -webkit-transform: scaleX(-1) scaleY(-1);
+    -o-transform: scaleX(-1) scaleY(-1);
+    transform: scaleX(-1) scaleY(-1);
+    filter: fliph + flipv;
+}
+-->
+</style>
+</head>
+<body>
+<a name="outline"></a><h1>Document Outline</h1>
+<ul>
+<li><a href="html/TauManual4.1s.html#6">1 Introduction</a>
+<ul>
+<li><a href="html/TauManual4.1s.html#6">1.1 Preface</a></li>
+<li><a href="html/TauManual4.1s.html#7">1.2 About the name ARGUS</a></li>
+<li><a href="html/TauManual4.1s.html#7">1.3 Contact</a></li>
+<li><a href="html/TauManual4.1s.html#7">1.4 Open Source</a></li>
+<li><a href="html/TauManual4.1s.html#8">1.5 Acknowledgments</a></li>
+<li><a href="html/TauManual4.1s.html#9">1.6 Latest improvements</a></li>
+<li><a href="html/TauManual4.1s.html#9">1.7 The structure of this manual</a></li>
+</ul>
+</li>
+<li><a href="html/TauManual4.1s.html#10">2 Producing Safe tables</a>
+<ul>
+<li><a href="html/TauManual4.1s.html#10">2.1 Introduction</a></li>
+<li><a href="html/TauManual4.1s.html#10">2.2 Sensitive cells in magnitude tables5</a></li>
+<li><a href="html/TauManual4.1s.html#12">2.3 Sensitive cells in frequency count tables</a></li>
+<li><a href="html/TauManual4.1s.html#12">2.4 Table redesign</a></li>
+<li><a href="html/TauManual4.1s.html#12">2.5 Secondary cell suppression</a></li>
+<li><a href="html/TauManual4.1s.html#13">2.6 Information loss in terms of cell costs8</a></li>
+<li><a href="html/TauManual4.1s.html#13">2.7 Series of tables</a></li>
+<li><a href="html/TauManual4.1s.html#14">2.8 The Hypercube/GHMITER method9</a>
+<ul>
+<li><a href="html/TauManual4.1s.html#14">2.8.1 The hypercube method</a></li>
+<li><a href="html/TauManual4.1s.html#15">2.8.2 The ARGUS implementation of GHMITER</a></li>
+</ul>
+</li>
+<li><a href="html/TauManual4.1s.html#18">2.9 Optimisation models for secondary cell suppression10</a></li>
+<li><a href="html/TauManual4.1s.html#20">2.10 The Modular approach11</a></li>
+<li><a href="html/TauManual4.1s.html#24">2.11 The modular approach for linked tables</a></li>
+<li><a href="html/TauManual4.1s.html#25">2.12 Network solution for large 2 dimensional tables with one hierarchy</a></li>
+<li><a href="html/TauManual4.1s.html#26">2.13 Controlled Tabular Adjustment12</a></li>
+<li><a href="html/TauManual4.1s.html#29">2.14 Controlled rounding13</a></li>
+<li><a href="html/TauManual4.1s.html#31">2.15 Audit</a></li>
+<li><a href="html/TauManual4.1s.html#34">2.16 Functional design of τ-argus</a></li>
+</ul>
+</li>
+<li><a href="html/TauManual4.1s.html#35">3 A tour of τ-ARGUS</a>
+<ul>
+<li><a href="html/TauManual4.1s.html#35">3.1 Preparation</a>
+<ul>
+<li><a href="html/TauManual4.1s.html#36">3.1.1 First steps</a></li>
+<li><a href="html/TauManual4.1s.html#36">3.1.2 Open a microdata file</a></li>
+<li><a href="html/TauManual4.1s.html#37">3.1.3 Specify metafile</a></li>
+<li><a href="html/TauManual4.1s.html#41">3.1.4 Specify tables</a></li>
+</ul>
+</li>
+<li><a href="html/TauManual4.1s.html#43">3.2 The process of disclosure control</a>
+<ul>
+<li><a href="html/TauManual4.1s.html#44">3.2.1.1 Cell information</a></li>
+<li><a href="html/TauManual4.1s.html#46">3.2.1.2 Recode</a></li>
+<li><a href="html/TauManual4.1s.html#49">3.2.1.3 Secondary Suppression</a></li>
+<li><a href="html/TauManual4.1s.html#51">3.2.1.4 Summary Window</a></li>
+</ul>
+</li>
+<li><a href="html/TauManual4.1s.html#52">3.3 Save the safe table</a></li>
+</ul>
+</li>
+<li><a href="html/TauManual4.1s.html#54">4 Reference Section - Description of the Menu Items</a>
+<ul>
+<li><a href="html/TauManual4.1s.html#54">4.1 Menu structure</a></li>
+<li><a href="html/TauManual4.1s.html#56">4.2 Viewing the table</a>
+<ul>
+<li><a href="html/TauManual4.1s.html#59">4.2.1 A priori info</a></li>
+<li><a href="html/TauManual4.1s.html#60">4.2.2 Global recoding</a></li>
+<li><a href="html/TauManual4.1s.html#64">4.2.3 Secondary suppression</a>
+<ul>
+<li><a href="html/TauManual4.1s.html#64">4.2.3.1 Hypercube</a></li>
+<li><a href="html/TauManual4.1s.html#66">4.2.3.2 Modular</a></li>
+<li><a href="html/TauManual4.1s.html#66">4.2.3.3 Optimal</a></li>
+<li><a href="html/TauManual4.1s.html#67">4.2.3.4 Network</a></li>
+<li><a href="html/TauManual4.1s.html#68">4.2.3.5 After the suppression</a></li>
+</ul>
+</li>
+<li><a href="html/TauManual4.1s.html#69">4.2.4 Controlled Tabular Adjustment</a></li>
+<li><a href="html/TauManual4.1s.html#70">4.2.5 Controlled rounding</a></li>
+<li><a href="html/TauManual4.1s.html#74">4.2.6 The audit procedure</a></li>
+<li><a href="html/TauManual4.1s.html#76">4.2.7 The Options at the Bottom of the table</a></li>
+</ul>
+</li>
+<li><a href="html/TauManual4.1s.html#78">4.3 The File menu</a>
+<ul>
+<li><a href="html/TauManual4.1s.html#78">4.3.1 File | Open Microdata</a></li>
+<li><a href="html/TauManual4.1s.html#79">4.3.2 File | Open Table</a></li>
+<li><a href="html/TauManual4.1s.html#82">4.3.3 File | Open Table Set</a></li>
+<li><a href="html/TauManual4.1s.html#82">4.3.4 File | Open Batch Process</a></li>
+<li><a href="html/TauManual4.1s.html#83">4.3.5 File | Exit</a></li>
+</ul>
+</li>
+<li><a href="html/TauManual4.1s.html#83">4.4 The Specify menu</a>
+<ul>
+<li><a href="html/TauManual4.1s.html#83">4.4.1 Specify | Metafile [for microdata]</a></li>
+<li><a href="html/TauManual4.1s.html#86">4.4.2 Specify | Metafile [SPSS System files]</a></li>
+<li><a href="html/TauManual4.1s.html#87">4.4.3 Specify | Metafile [for tabular data]</a></li>
+<li><a href="html/TauManual4.1s.html#89">4.4.4 Specify | Specify Tables [for microdata]</a></li>
+<li><a href="html/TauManual4.1s.html#96">4.4.5 Specify | Specify tables [for tabular data]</a></li>
+</ul>
+</li>
+<li><a href="html/TauManual4.1s.html#97">4.5 The Modify menu</a>
+<ul>
+<li><a href="html/TauManual4.1s.html#97">4.5.1 Modify | Select Table</a></li>
+<li><a href="html/TauManual4.1s.html#97">4.5.2 Modify | Linked Tables</a></li>
+</ul>
+</li>
+<li><a href="html/TauManual4.1s.html#102">4.6 The Output menu</a>
+<ul>
+<li><a href="html/TauManual4.1s.html#102">4.6.1 Output | Save Table</a></li>
+<li><a href="html/TauManual4.1s.html#104">4.6.2 Output | View Report</a></li>
+<li><a href="html/TauManual4.1s.html#106">4.6.3 Output | Generate apriori</a></li>
+<li><a href="html/TauManual4.1s.html#108">4.6.4 Output | Write Batch File</a></li>
+</ul>
+</li>
+<li><a href="html/TauManual4.1s.html#108">4.7 The Help menu</a>
+<ul>
+<li><a href="html/TauManual4.1s.html#108">4.7.1 Help | Contents</a></li>
+<li><a href="html/TauManual4.1s.html#108">4.7.2 Help | News</a></li>
+<li><a href="html/TauManual4.1s.html#108">4.7.3 Help | Options</a></li>
+<li><a href="html/TauManual4.1s.html#109">4.7.4 Help | About</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a href="html/TauManual4.1s.html#111">5 Further descriptions</a>
+<ul>
+<li><a href="html/TauManual4.1s.html#111">5.1 Meta data files</a>
+<ul>
+<li><a href="html/TauManual4.1s.html#111">5.1.1 Meta data for fixed format micro data</a></li>
+<li><a href="html/TauManual4.1s.html#114">5.1.2 Meta data for free format micro data</a></li>
+<li><a href="html/TauManual4.1s.html#115">5.1.3 Meta data for SPSS system files</a></li>
+<li><a href="html/TauManual4.1s.html#115">5.1.4 Meta data for tabular data files</a></li>
+</ul>
+</li>
+<li><a href="html/TauManual4.1s.html#117">5.2 Hierarchy file</a></li>
+<li><a href="html/TauManual4.1s.html#118">5.3 Codelist file</a></li>
+<li><a href="html/TauManual4.1s.html#118">5.4 Global recode file</a></li>
+<li><a href="html/TauManual4.1s.html#119">5.5 The JJ-file format</a></li>
+<li><a href="html/TauManual4.1s.html#120">5.6 The apriori file</a></li>
+<li><a href="html/TauManual4.1s.html#122">5.7 The Batch command file</a></li>
+<li><a href="html/TauManual4.1s.html#126">5.8 Log file</a></li>
+</ul>
+</li>
+<li><a href="html/TauManual4.1s.html#128">6 Index</a></li>
+</ul>
+<hr/>
+</body>
+</html>
