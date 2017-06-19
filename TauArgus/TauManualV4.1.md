@@ -1,4 +1,4 @@
-<img src="https://github.com/sdcTools/manuals/wiki/TauArgus/images/TauManualV4.1.png" alt="background image" width="446" height="631" />
+<img src="https://github.com/sdcTools/manuals/wiki/TauArgus/images/TauManualV4.1.png" alt="background image" width="446" height="446" />
 
 
 τ-ARGUS
