@@ -23,4 +23,5 @@ supposed to end, as we believe that the package is a winner and not
 mythological ARGUS is.
 
 <a name=footnote2></a>\[2\] This interpretation is due to Peter Kooiman, former head of the methodology department at Statistics Netherlands.
-<a name=footnote2></a>\[2\] The original copy of this engraving is in the collection of ‘Het Leidsch Prentenkabinet’ in Leiden, The Netherlands.
+
+<a name=footnote2></a>\[3\] The original copy of this engraving is in the collection of ‘Het Leidsch Prentenkabinet’ in Leiden, The Netherlands.
