@@ -18,5 +18,5 @@ and not a loser as the mythological ARGUS is.
 <a name=footnote2></a>\[2\] This interpretation is due to Peter Kooiman, former head of the methodology department
 at Statistics Netherlands.
 
-<a name=footnote2></a>\[3\] The original copy of this engraving is in the collection of ‘Het Leidsch Prentenkabinet’
+<a name=footnote3></a>\[3\] The original copy of this engraving is in the collection of ‘Het Leidsch Prentenkabinet’
 in Leiden, The Netherlands.
