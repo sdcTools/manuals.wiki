@@ -1,3 +1,3 @@
 [Home](https://github.com/sdcTools/manuals/wiki)
 
-[Tau-Argus](https://github.com/sdcTools/manuals/wiki/TauArgus/TauManualV4.1)
+[Tau-Argus](https://github.com/sdcTools/manuals/wiki/TauManualV4.1)
