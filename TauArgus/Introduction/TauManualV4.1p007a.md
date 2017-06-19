@@ -15,7 +15,7 @@ were planted onto a bird’s tail - a type of bird that we now kno
 peacock. That explains why a peacock has these eye-shaped marks on its tail. This
 also explains the picture on the cover of this manual. It is a copperplate engraving
 of Gerard de Lairesse (1641-1711) depicting the process where the eyes of ARGUS
-are being removed and placed on the peacock’s tail<sup>\[[3](#footnote3)\]</sup>
+are being removed and placed on the peacock’s tail.<sup>\[[3](#footnote3)\]</sup>
 
 Like the mythological ARGUS, the software is supposed to guard something, in this
 case   data.   This   is   where   the   similarity   between   the   myth   and   the   package   is
